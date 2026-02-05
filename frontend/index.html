@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Literature Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+<div class="overlay"></div>
+
+<div class="page-center">
+    <div class="chat-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <button class="new-chat-btn" onclick="newChat()">+ New Chat</button>
+
+            <div class="history-header">
+                Your Chats
+                <span class="clear-all" onclick="clearAllChats()">Clear</span>
+            </div>
+
+            <div id="chat-history" class="chat-history"></div>
+        </aside>
+
+        <!-- CHAT MAIN -->
+        <section class="chat-main">
+            <div class="chat-header">📚 Literature Chatbot</div>
+
+            <div id="chat-box" class="chat-box">
+                <div class="welcome-message">
+                    Ask me anything about literature — I’m here to answer you.
+                </div>
+            </div>
+
+            <div class="chat-input">
+                <input id="user-input" type="text" placeholder="Ask about literature..." />
+                <button onclick="sendMessage()">Send</button>
+            </div>
+
+             <!-- FOOTER -->
+            <div class="chat-footer">
+                © paripoorana@2026
+            </div>
+</div>
+        </section>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
